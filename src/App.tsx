@@ -349,7 +349,7 @@ export default function App() {
           <div className="flex items-center gap-4 text-[11px] font-mono tracking-wider">
             <span className="flex items-center gap-1.5 text-accent-amber font-semibold">
               <ShieldCheck className="w-3.5 h-3.5 animate-pulse" />
-              JCAL Licensed Private Chauffeurs #JT-204
+              JCAL Licensed Private Chauffeurs Jcal#1310
             </span>
             <span className="hidden md:inline text-gray-400">•</span>
             <span className="hidden md:inline text-[10px] text-gray-300 font-medium tracking-wide">Easy Private Tour & VIP Transfer Reservations</span>
