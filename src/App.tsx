@@ -1822,7 +1822,7 @@ export default function App() {
                 Crafting luxury escapes, custom sightseeing journeys, and executive private airport transfers with elite-level safety, legal licenses, and Caribbean heart.
               </p>
               <div className="flex items-center gap-3 pt-2 text-accent-amber text-xs font-mono">
-                <span>🛡️ JCAL #JT-204</span>
+                <span>🛡️ JCAL#1310 </span>
                 <span>•</span>
                 <span>🌴 TPDCo Approved</span>
               </div>
